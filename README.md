@@ -15,6 +15,8 @@ Requires Paseo 0.22.4 or later. Tested with the Paseo web app at phone and table
    paseo plugin install github:akikuno/paseo-chat-finder
    ```
 
+   It is also on npm: `paseo plugin install npm:paseo-chat-finder`.
+
 3. Each app asks whether to allow the plugin. Allow Chat Finder.
 
 Update with `paseo plugin update paseo-chat-finder`.

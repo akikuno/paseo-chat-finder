@@ -15,6 +15,8 @@ Paseo 0.22.4以上が必要です。動作確認は、Windowsのホストに接�
    paseo plugin install github:akikuno/paseo-chat-finder
    ```
 
+   npmからも入れられます: `paseo plugin install npm:paseo-chat-finder`
+
 3. アプリごとに、プラグインを許可するか確認されます。Chat Finderを許可してください。
 
 更新には`paseo plugin update paseo-chat-finder`を使います。
