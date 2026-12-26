@@ -1,0 +1,14 @@
+{
+  "id": "paseo-chat-finder",
+  "name": "Chat Finder",
+  "description": "Search one chat or all of them, and browse your own messages, on phones and tablets too.",
+  "translations": {
+    "ja": {
+      "name": "Chat Finder",
+      "description": "チャット内の検索、全チャットの横断検索、自分の発言の一覧表示。スマホとタブレットでも使えます。"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
