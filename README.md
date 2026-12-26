@@ -6,7 +6,7 @@ Finds earlier messages in your [Paseo](https://paseo.sh) chats. It also works on
 
 ## Install
 
-Requires Paseo 0.22.4 or later. Tested with the Paseo web app at phone and tablet sizes, connected to a Windows host. The iOS and Android apps have not been tested yet.
+Requires Paseo 0.22.4 or later. Tested with the Paseo app on a tablet and with the web app at phone and tablet sizes, connected to a Windows host. The app has not been tested on a phone yet.
 
 1. Enable plugins in **Settings > Plugins**.
 2. Run:
