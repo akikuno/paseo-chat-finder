@@ -1,7 +1,26 @@
-Finds earlier messages in a chat, including on phones and tablets.
+Chat Finder finds earlier messages in your Paseo chats. It is made for phones and tablets, and works on desktop too.
 
-Open it with the Find pill above the composer or from the Command Center. It opens a tab that lists your own messages, newest first. Type to search, or switch to all messages to include the agent's replies. Switch to all chats to search every open chat on the host at once. Tap a result to read that message and the ones around it. Buttons at the bottom return to the results or to the chat.
+Press **Find** above the message box, or run **Find in chat** from the Command Center. A tab opens with your own messages, newest first.
 
-Every word you type must appear in the message. Case and full-width characters are ignored. Identical prompts are folded into one row while you browse.
+- **Search as you type.** Every word must appear in the message. Case and full-width characters are ignored.
+- **One chat or all chats.** Search the current chat, or every chat on the host. Each result names its project and chat.
+- **Your messages or everyone's.** Include the agent's replies when you need them.
+- **Read in context.** Tap a result to read the whole message, show the ones before and after it, and copy them.
+- **Easy to go back.** Buttons at the bottom of the screen return to the results or to the chat.
 
-The plugin reads the chat history on the machine that runs Paseo and keeps the text of those chats in memory. It sends nothing to other services. It leaves out tool output and reasoning. Searching all chats leaves out archived chats and subagents. It cannot scroll the original chat to a message.
+Prompts that were sent several times, such as scheduled ones, share one row with a count.
+
+## Requirements
+
+Paseo 0.22.4 or later on the host and in the app. No accounts, tokens or extra tools are needed. The interface is in English and Japanese.
+
+## Data
+
+The plugin reads chat history through Paseo on the host and keeps message text in memory while it runs. Results travel over your existing Paseo connection to the app. It writes no files, runs no commands and contacts no other service.
+
+## Limits
+
+- It cannot scroll the original chat to a message.
+- Tool output and reasoning are not searched.
+- Searching all chats leaves out archived chats and subagents.
+- The first search reads the history and can take a few seconds.

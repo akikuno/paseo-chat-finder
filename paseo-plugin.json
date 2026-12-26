@@ -1,11 +1,23 @@
 {
   "id": "paseo-chat-finder",
   "name": "Chat Finder",
-  "description": "Search one chat or all of them, and browse your own messages, on phones and tablets too.",
+  "description": "Find earlier messages in one Paseo chat or all of them, on phones, tablets and desktop.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/overview-en.png",
+    "assets/mine-en.png",
+    "assets/search-en.png",
+    "assets/read-en.png"
+  ],
   "translations": {
     "ja": {
-      "name": "Chat Finder",
-      "description": "チャット内の検索、全チャットの横断検索、自分の発言の一覧表示。スマホとタブレットでも使えます。"
+      "description": "1つのチャットからもすべてのチャットからも、過去の発言を探せます。スマートフォン、タブレット、PCに対応します。",
+      "media": [
+        "assets/overview-ja.png",
+        "assets/mine-ja.png",
+        "assets/search-ja.png",
+        "assets/read-ja.png"
+      ]
     }
   },
   "requirements": {

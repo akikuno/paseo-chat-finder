@@ -4,6 +4,8 @@
 
 Finds earlier messages in your [Paseo](https://paseo.sh) chats. It also works on phones and tablets, where Paseo 0.22.4 has no search inside a chat.
 
+<img src="./assets/overview-en.png" alt="Chat Finder showing search results from all chats and one message in context">
+
 ## Install
 
 Requires Paseo 0.22.4 or later. Tested with the Paseo app on a tablet and with the web app at phone and tablet sizes, connected to a Windows host. The app has not been tested on a phone yet.
