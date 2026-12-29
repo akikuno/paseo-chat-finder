@@ -4,6 +4,7 @@ import {
   useTranslation,
 } from "@getpaseo/plugin/client";
 import { ComposerPill } from "@getpaseo/plugin/client/ui";
+import { offerFinder } from "./client/embed";
 import { FinderPanel } from "./client/finder-panel";
 import { messages } from "./client/messages";
 
@@ -45,5 +46,5 @@ export default function contribute(client: PluginClientContext) {
       workspaceLayout.open({ panelId: "finder", params: { agentId: agent.id } });
     },
   });
-  return () => {};
+  return offerFinder(client);
 }

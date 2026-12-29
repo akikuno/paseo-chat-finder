@@ -1,22 +1,20 @@
-import {
-  type PluginAgentPanelProps,
-  useRpc,
-  useTranslation,
-} from "@getpaseo/plugin/client";
+import { useTranslation } from "@getpaseo/plugin/client";
 import { copyText, Icon, Markdown, ScrollView, useToast } from "@getpaseo/plugin/client/ui";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { ActivityIndicator, Pressable, Text, View } from "react-native";
 import { readRpc } from "../shared/messages";
 import { BarButton, BottomBar, TextButton } from "./controls";
+import type { FinderProps } from "./finder-panel";
 import { messages } from "./messages";
+import { useRpc } from "./rpc";
 import { formatTime } from "./time";
 
 const STEP = 5;
 
 /** Opens at the chosen message. Earlier ones load on request, so it starts at the top. */
 export function MessageReader(
-  props: PluginAgentPanelProps & {
+  props: FinderProps & {
     target: { agentId: string; chat: string | null; seq: number };
     onBack: () => void;
   },

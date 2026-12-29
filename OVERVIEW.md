@@ -7,6 +7,7 @@ Press **Find** above the message box, or run **Find in chat** from the Command C
 - **Your messages or everyone's.** Include the agent's replies when you need them.
 - **Read in context.** Tap a result to read the whole message, show the ones before and after it, and copy them.
 - **Easy to go back.** Buttons at the bottom of the screen return to the results or to the chat.
+- **Beside GroupDock cards.** With GroupDock 0.9.0 or later on the same host, a magnifier in each card opens this search beside the cards.
 
 Prompts that were sent several times, such as scheduled ones, share one row with a count.
 

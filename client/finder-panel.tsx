@@ -1,6 +1,5 @@
 import {
   type PluginAgentPanelProps,
-  useRpc,
   useTranslation,
 } from "@getpaseo/plugin/client";
 import { FlatList, Icon, TextInput } from "@getpaseo/plugin/client/ui";
@@ -12,6 +11,7 @@ import { highlight } from "./highlight";
 import { BarButton, BottomBar, Choice, TextButton } from "./controls";
 import { MessageReader } from "./message-reader";
 import { messages } from "./messages";
+import { useRpc } from "./rpc";
 import { formatTime } from "./time";
 
 const PAGE = 50;
@@ -22,7 +22,12 @@ interface Opened {
   seq: number;
 }
 
-export function FinderPanel(props: PluginAgentPanelProps) {
+/** What the finder needs of a panel, so another plugin's screen can show it too. */
+export type FinderProps = Pick<PluginAgentPanelProps, "theme" | "params" | "revision"> & {
+  navigation?: { openAgent(input: { agentId: string }): void } | null;
+};
+
+export function FinderPanel(props: FinderProps) {
   const { theme, params, navigation, revision } = props;
   const { agentId } = params;
   const { t } = useTranslation(messages);

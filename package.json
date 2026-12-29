@@ -1,6 +1,6 @@
 {
   "name": "paseo-chat-finder",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Find earlier messages in one Paseo chat or all of them, on phones, tablets and desktop.",
   "keywords": [
     "paseo",
